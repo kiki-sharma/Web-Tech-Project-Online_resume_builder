@@ -1,0 +1,102 @@
+body{
+font-family: 'Poppins', sans-serif;
+background: linear-gradient(120deg,#667eea,#764ba2);
+margin:0;
+padding:30px;
+}
+
+.title{
+text-align:center;
+color:white;
+margin-bottom:30px;
+}
+
+.container{
+display:flex;
+gap:30px;
+justify-content:center;
+}
+
+.form-section{
+width:350px;
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.resume-section{
+width:600px;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+width:100%;
+padding:12px;
+margin-top:15px;
+border:none;
+border-radius:8px;
+background:#667eea;
+color:white;
+font-weight:600;
+cursor:pointer;
+}
+
+button:hover{
+background:#5563d1;
+}
+
+.download-btn{
+margin-top:20px;
+}
+
+#resume{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* HEADER */
+
+.resume-header{
+display:flex;
+align-items:center;
+gap:20px;
+border-bottom:2px solid #eee;
+padding-bottom:15px;
+}
+
+#rphoto{
+width:90px;
+height:90px;
+border-radius:50%;
+object-fit:cover;
+}
+
+/* BODY */
+
+.resume-body{
+display:flex;
+margin-top:20px;
+gap:40px;
+}
+
+.left{
+width:30%;
+}
+
+.right{
+width:70%;
+}
+
+ul{
+padding-left:18px;
+}

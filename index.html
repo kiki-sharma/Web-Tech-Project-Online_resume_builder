@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Professional Resume Builder</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<!-- PDF Export -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+</head>
+
+<body>
+
+<h1 class="title">Online Resume Builder</h1>
+
+<div class="container">
+
+<!-- FORM -->
+<div class="form-section">
+
+<h2>Enter Your Details</h2>
+
+<label>Profile Photo</label>
+<input type="file" id="photo" accept="image/*">
+
+<label>Full Name</label>
+<input type="text" id="name">
+
+<label>Email</label>
+<input type="text" id="email">
+
+<label>Phone</label>
+<input type="text" id="phone">
+
+<label>Skills (comma separated)</label>
+<textarea id="skills"></textarea>
+
+<label>Education</label>
+<textarea id="education"></textarea>
+
+<label>Experience</label>
+<textarea id="experience"></textarea>
+
+<button onclick="generateResume()">Generate Resume</button>
+
+</div>
+
+
+<!-- RESUME -->
+<div class="resume-section">
+
+<div id="resume">
+
+<div class="resume-header">
+
+<img id="rphoto">
+
+<div>
+<h2 id="rname"></h2>
+<p id="remail"></p>
+<p id="rphone"></p>
+</div>
+
+</div>
+
+<div class="resume-body">
+
+<div class="left">
+
+<h3>Skills</h3>
+<ul id="rskills"></ul>
+
+</div>
+
+<div class="right">
+
+<h3>Education</h3>
+<p id="reducation"></p>
+
+<h3>Experience</h3>
+<p id="rexperience"></p>
+
+</div>
+
+</div>
+
+</div>
+
+<button class="download-btn" onclick="downloadPDF()">Download Resume PDF</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
